@@ -1,0 +1,362 @@
+[
+  {
+    "id": "studio_blue",
+    "file": "assets/hdri/blue_photo_studio_1k.hdr",
+    "type": "hdri",
+    "source": "https://polyhaven.com/a/blue_photo_studio",
+    "license": "CC0",
+    "size": 1657733,
+    "usage": "1024×512 RGBE，影棚环境光与模型预览",
+    "forbidden": "勿用作室外天空或以网页预览图替代",
+    "sha256": "65f086b4e9b64f4e2d01e3268a30fd982572be81d88c0477349e3a704032294f",
+    "canonical": {
+      "file": "Assets/hdri/studio/studio_blue_1k.hdr",
+      "sha256": "65f086b4e9b64f4e2d01e3268a30fd982572be81d88c0477349e3a704032294f",
+      "size": 1657733
+    },
+    "aliases": [
+      "Assets/hdri/studio/studio_blue_1k.hdr"
+    ]
+  },
+  {
+    "id": "concrete_049_albedo",
+    "file": "assets/textures/Concrete049_1K-JPG_Color.jpg",
+    "type": "texture",
+    "source": "https://ambientcg.com/a/Concrete049",
+    "license": "CC0",
+    "size": 1984712,
+    "usage": "1024×1024 sRGB 混凝土底色",
+    "forbidden": "不当作线性数据图",
+    "sha256": "23a477f55b07c12be10eac862a84b7287ad74133f3c3dc640e8e604dc9fde797",
+    "canonical": {
+      "file": "Assets/textures/campus/concrete_049_albedo.jpg",
+      "sha256": "23a477f55b07c12be10eac862a84b7287ad74133f3c3dc640e8e604dc9fde797",
+      "size": 1984712
+    },
+    "aliases": [
+      "Assets/textures/campus/concrete_049_albedo.jpg"
+    ]
+  },
+  {
+    "id": "concrete_049_normal_gl",
+    "file": "assets/textures/Concrete049_1K-JPG_NormalGL.jpg",
+    "type": "texture",
+    "source": "https://ambientcg.com/a/Concrete049",
+    "license": "CC0",
+    "size": 2144102,
+    "usage": "1024×1024 非颜色 OpenGL 法线",
+    "forbidden": "不得按 sRGB 解读或直接作为 DX 法线",
+    "sha256": "976b5475b8e25ff46095ad33206769f9329bdb91ba34e64e8308314c9d4a2e90",
+    "canonical": {
+      "file": "Assets/textures/campus/concrete_049_normal_gl.jpg",
+      "sha256": "976b5475b8e25ff46095ad33206769f9329bdb91ba34e64e8308314c9d4a2e90",
+      "size": 2144102
+    },
+    "aliases": [
+      "Assets/textures/campus/concrete_049_normal_gl.jpg"
+    ]
+  },
+  {
+    "id": "concrete_049_roughness",
+    "file": "assets/textures/Concrete049_1K-JPG_Roughness.jpg",
+    "type": "texture",
+    "source": "https://ambientcg.com/a/Concrete049",
+    "license": "CC0",
+    "size": 755943,
+    "usage": "1024×1024 非颜色粗糙度",
+    "forbidden": "不得按 sRGB 解读或直接用作光滑度",
+    "sha256": "3f1cf265727b768dab07f74089b58e4c639b6ce1d9c9b0dd60cb5eb403fef45e",
+    "canonical": {
+      "file": "Assets/textures/campus/concrete_049_roughness.jpg",
+      "sha256": "3f1cf265727b768dab07f74089b58e4c639b6ce1d9c9b0dd60cb5eb403fef45e",
+      "size": 755943
+    },
+    "aliases": [
+      "Assets/textures/campus/concrete_049_roughness.jpg"
+    ]
+  },
+  {
+    "id": "school_desk",
+    "file": "assets/models/SchoolDesk_01_1k.blend",
+    "type": "model",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "license": "CC0",
+    "size": 228002,
+    "usage": "教室课桌，米制，2262 顶点、2273 面，四张相对路径贴图",
+    "forbidden": "不得单独挪动依赖或替换游戏碰撞",
+    "sha256": "7c46cc6d167082300becf9107186488b73ff4c52cd974576ecd63677404b04e1",
+    "canonical": {
+      "file": "Assets/models/classroom/school_desk.blend",
+      "sha256": "6f7a24852f693fd95eaec156b8c4ab0d4e139c9aa725d1c6cdb4caf3cf972f2f",
+      "size": 186355
+    },
+    "aliases": [],
+    "derived": [
+      {
+        "file": "Assets/models/classroom/school_desk_mesh.json",
+        "sha256": "11334391e75f9d23bc07ad0150290c67f65c5ed33ffa60161cb143b76c5277e8",
+        "size": 312521,
+        "type": "mesh",
+        "usage": "课桌可编辑模型导出的三角网格，含法线和 UV"
+      }
+    ]
+  },
+  {
+    "id": "school_desk_albedo",
+    "file": "assets/models/textures/SchoolDesk_01_diff_1k.jpg",
+    "type": "texture",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "license": "CC0",
+    "size": 71566,
+    "usage": "1024×1024 课桌底色 sRGB",
+    "forbidden": "禁止单独更名或改变用途与色彩空间",
+    "sha256": "4fed6d98265c6be27b9e6c9b010a5bba55a9aca4edfcc3fae9a12309ca6a5b94",
+    "canonical": {
+      "file": "Assets/models/classroom/textures/school_desk_albedo.jpg",
+      "sha256": "4fed6d98265c6be27b9e6c9b010a5bba55a9aca4edfcc3fae9a12309ca6a5b94",
+      "size": 71566
+    },
+    "aliases": [
+      "Assets/models/classroom/textures/school_desk_albedo.jpg"
+    ]
+  },
+  {
+    "id": "school_desk_metallic",
+    "file": "assets/models/textures/SchoolDesk_01_metallic_1k.exr",
+    "type": "texture",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "license": "CC0",
+    "size": 71520,
+    "usage": "1024×1024 课桌金属度线性",
+    "forbidden": "禁止单独更名或改变用途与色彩空间",
+    "sha256": "0a2a17187c8f9e8d64a99c03ae86c7cefd3f4cb5a7f7fe9db228440f61e1b921",
+    "canonical": {
+      "file": "Assets/models/classroom/textures/school_desk_metallic.exr",
+      "sha256": "0a2a17187c8f9e8d64a99c03ae86c7cefd3f4cb5a7f7fe9db228440f61e1b921",
+      "size": 71520
+    },
+    "aliases": [
+      "Assets/models/classroom/textures/school_desk_metallic.exr"
+    ]
+  },
+  {
+    "id": "school_desk_normal_gl",
+    "file": "assets/models/textures/SchoolDesk_01_nor_gl_1k.exr",
+    "type": "texture",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "license": "CC0",
+    "size": 701695,
+    "usage": "1024×1024 课桌OpenGL 法线线性",
+    "forbidden": "禁止单独更名或改变用途与色彩空间",
+    "sha256": "0abfcceb28239b001e2d13bb5759188b2032cfb5b203fb0c71ee92da6749fe6c",
+    "canonical": {
+      "file": "Assets/models/classroom/textures/school_desk_normal_gl.exr",
+      "sha256": "0abfcceb28239b001e2d13bb5759188b2032cfb5b203fb0c71ee92da6749fe6c",
+      "size": 701695
+    },
+    "aliases": [
+      "Assets/models/classroom/textures/school_desk_normal_gl.exr"
+    ]
+  },
+  {
+    "id": "school_desk_roughness",
+    "file": "assets/models/textures/SchoolDesk_01_roughness_1k.jpg",
+    "type": "texture",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "license": "CC0",
+    "size": 103462,
+    "usage": "1024×1024 课桌粗糙度线性",
+    "forbidden": "禁止单独更名或改变用途与色彩空间",
+    "sha256": "4216dc514a6f3819a03b634272e6b2cd5858d4a8af7b8e9fc2993f40e9db4c05",
+    "canonical": {
+      "file": "Assets/models/classroom/textures/school_desk_roughness.jpg",
+      "sha256": "4216dc514a6f3819a03b634272e6b2cd5858d4a8af7b8e9fc2993f40e9db4c05",
+      "size": 103462
+    },
+    "aliases": [
+      "Assets/models/classroom/textures/school_desk_roughness.jpg"
+    ]
+  },
+  {
+    "id": "noto_sc_regular",
+    "file": "assets/fonts/noto_sans_sc_regular.ttf",
+    "type": "font",
+    "source": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
+    "license": "OFL",
+    "size": 10559284,
+    "usage": "思源系简体中文，正文 400",
+    "forbidden": "保留 NotoSansSC-OFL.txt，禁止单独销售字体或违规使用保留字体名",
+    "sha256": "d45f67f0a7c0ca3f256950777ce6a61cc7ce5f9696d02900cbbaac25f8aa7d16",
+    "attribution": "Noto Sans SC, Copyright 2014–2021 Adobe. OFL 1.1. See specs/NotoSansSC-OFL.txt",
+    "package": "@expo-google-fonts/noto-sans-sc@0.4.4",
+    "canonical": {
+      "file": "Assets/fonts/noto_sans_sc/noto_sans_sc_regular.ttf",
+      "sha256": "d45f67f0a7c0ca3f256950777ce6a61cc7ce5f9696d02900cbbaac25f8aa7d16",
+      "size": 10559284
+    },
+    "aliases": [
+      "Assets/fonts/noto_sans_sc/noto_sans_sc_regular.ttf"
+    ]
+  },
+  {
+    "id": "noto_sc_bold",
+    "file": "assets/fonts/noto_sans_sc_bold.ttf",
+    "type": "font",
+    "source": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
+    "license": "OFL",
+    "size": 10549020,
+    "usage": "思源系简体中文，标题 700",
+    "forbidden": "保留 NotoSansSC-OFL.txt，禁止单独销售字体或违规使用保留字体名",
+    "sha256": "9a38ae0ab28cd5a256f9ea8e00dedc688aac17f7915fcb000572990afa956b96",
+    "attribution": "Noto Sans SC, Copyright 2014–2021 Adobe. OFL 1.1. See specs/NotoSansSC-OFL.txt",
+    "package": "@expo-google-fonts/noto-sans-sc@0.4.4",
+    "canonical": {
+      "file": "Assets/fonts/noto_sans_sc/noto_sans_sc_bold.ttf",
+      "sha256": "9a38ae0ab28cd5a256f9ea8e00dedc688aac17f7915fcb000572990afa956b96",
+      "size": 10549020
+    },
+    "aliases": [
+      "Assets/fonts/noto_sans_sc/noto_sans_sc_bold.ttf"
+    ]
+  },
+  {
+    "id": "lucide_calendar",
+    "file": "assets/icons/calendar.svg",
+    "type": "icon",
+    "source": "https://lucide.dev/icons/calendar",
+    "license": "MIT",
+    "size": 408,
+    "usage": "24×24 日程入口",
+    "forbidden": "保留 Lucide-LICENSE.txt 中全部 MIT 和 ISC 声明，不得移除归属",
+    "sha256": "52482db23c8b4782e08fda2ae2aa3685ac035e554a4b3fbaf8a4803572a0ba14",
+    "attribution": "Feather © Cole Bemis (MIT), Lucide Icons and Contributors (ISC). See specs/Lucide-LICENSE.txt",
+    "package": "lucide-static@1.97.0",
+    "canonical": {
+      "file": "Assets/icons/hud/hud_calendar.svg",
+      "sha256": "52482db23c8b4782e08fda2ae2aa3685ac035e554a4b3fbaf8a4803572a0ba14",
+      "size": 408
+    },
+    "aliases": [
+      "Assets/icons/hud/hud_calendar.svg"
+    ]
+  },
+  {
+    "id": "lucide_clock",
+    "file": "assets/icons/clock.svg",
+    "type": "icon",
+    "source": "https://lucide.dev/icons/clock",
+    "license": "MIT",
+    "size": 347,
+    "usage": "24×24 时间与快进",
+    "forbidden": "保留 Lucide-LICENSE.txt 中全部 MIT 和 ISC 声明，不得移除归属",
+    "sha256": "33aba9f3bec8f539faa772e04e285c51a6d09f65aa580bd13d2fddee70fb4954",
+    "attribution": "Feather © Cole Bemis (MIT), Lucide Icons and Contributors (ISC). See specs/Lucide-LICENSE.txt",
+    "package": "lucide-static@1.97.0",
+    "canonical": {
+      "file": "Assets/icons/hud/hud_clock.svg",
+      "sha256": "33aba9f3bec8f539faa772e04e285c51a6d09f65aa580bd13d2fddee70fb4954",
+      "size": 347
+    },
+    "aliases": [
+      "Assets/icons/hud/hud_clock.svg"
+    ]
+  },
+  {
+    "id": "school_desk_albedo_2k",
+    "file": "Assets/models/classroom/textures/school_desk_albedo_2k.jpg",
+    "type": "texture",
+    "width": 2048,
+    "height": 2048,
+    "channels": "RGB",
+    "colorSpace": "sRGB",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "download": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/SchoolDesk_01/SchoolDesk_01_diff_2k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "legalCode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "size": 259340,
+    "sha256": "e02cca7645b4ac33aec1d13457d6346fc44bc23e31c321ff1484f32d2523fbf3",
+    "aliases": [],
+    "usage": "2048×2048 课桌底色 sRGB，高清运行时材质",
+    "forbidden": "禁止单独更名或改变用途与色彩空间"
+  },
+  {
+    "id": "concrete_049_albedo_2k",
+    "file": "Assets/textures/campus/concrete_049_albedo_2k.jpg",
+    "type": "texture",
+    "width": 2048,
+    "height": 2048,
+    "channels": "RGB",
+    "colorSpace": "sRGB",
+    "source": "https://ambientcg.com/a/Concrete049",
+    "download": "https://ambientcg.com/get?file=Concrete049_2K-JPG.zip",
+    "license": "CC0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "legalCode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "size": 7546038,
+    "sha256": "42d98767a1c34136c77df6a080c46323f76f3c5bc187c3b70acaf5ca22a23e4c",
+    "archiveSha256": "ecffb635133e48f16edf5c5eb173fb8cd18524bef9390e8491e0d11142363422",
+    "archiveMember": "Concrete049_2K-JPG_Color.jpg",
+    "aliases": [],
+    "usage": "2048×2048 sRGB 混凝土底色，高清运行时材质",
+    "forbidden": "不当作线性数据图"
+  },
+  {
+    "id": "concrete_049_normal_gl_2k",
+    "file": "Assets/textures/campus/concrete_049_normal_gl_2k.jpg",
+    "type": "texture",
+    "width": 2048,
+    "height": 2048,
+    "channels": "RGB",
+    "colorSpace": "linear/OpenGL",
+    "source": "https://ambientcg.com/a/Concrete049",
+    "download": "https://ambientcg.com/get?file=Concrete049_2K-JPG.zip",
+    "license": "CC0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "legalCode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "size": 9070950,
+    "sha256": "788e3a06eab3b5c065cc18f9c4481ff37363fc831ba72a480f12d5f3c51876c4",
+    "archiveSha256": "ecffb635133e48f16edf5c5eb173fb8cd18524bef9390e8491e0d11142363422",
+    "archiveMember": "Concrete049_2K-JPG_NormalGL.jpg",
+    "aliases": [],
+    "usage": "2048×2048 非颜色 OpenGL 法线，高清运行时材质",
+    "forbidden": "不得按 sRGB 解读或直接作为 DX 法线"
+  },
+  {
+    "id": "concrete_049_roughness_2k",
+    "file": "Assets/textures/campus/concrete_049_roughness_2k.jpg",
+    "type": "texture",
+    "width": 2048,
+    "height": 2048,
+    "channels": "L",
+    "colorSpace": "linear",
+    "source": "https://ambientcg.com/a/Concrete049",
+    "download": "https://ambientcg.com/get?file=Concrete049_2K-JPG.zip",
+    "license": "CC0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "legalCode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "size": 2956237,
+    "sha256": "d121aca3a0cf4bbc092a06714e4d74a52b9a1470a2d0a8b3300b6538d0129195",
+    "archiveSha256": "ecffb635133e48f16edf5c5eb173fb8cd18524bef9390e8491e0d11142363422",
+    "archiveMember": "Concrete049_2K-JPG_Roughness.jpg",
+    "aliases": [],
+    "usage": "2048×2048 非颜色粗糙度，高清运行时材质",
+    "forbidden": "不得按 sRGB 解读或直接用作光滑度"
+  },
+  {
+    "id": "september_sky",
+    "file": "Assets/art/september_sky.jpg",
+    "type": "illustration",
+    "source": "ArtAudit/media/SeptemberSky.py",
+    "width": 1920,
+    "height": 1080,
+    "colorSpace": "sRGB",
+    "license": "Project-original",
+    "attribution": "梧湾高中原创程序绘画。随本项目源码及构建分发，详见 ThirdPartyNotices.txt。",
+    "size": 1872906,
+    "sha256": "d07eb43f59fbce0576356d7a787abcfd9351d9b919ea3397b289da8a68b029e9",
+    "usage": "双端首屏校园主视觉",
+    "forbidden": "不可当作第三方开放授权素材或跨项目授权证明",
+    "aliases": []
+  }
+]

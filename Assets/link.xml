@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="HighSchoolSimulator.Core.*" preserve="all" />
+    <type fullname="HighSchoolSimulator.UnityClient.SchoolPlayer/CursorInfo" preserve="all" />
+  </assembly>
+  <assembly fullname="System.Runtime.Serialization" preserve="all" />
+</linker>

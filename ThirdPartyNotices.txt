@@ -1,0 +1,35 @@
+梧湾高中 · Wuwan High School 0.5.1
+
+本项目自有代码、着色器、构建脚本和说明文档采用 MIT 许可，见 LICENSE。
+游戏原创美术及截图可随本项目的源码和构建一并分发。美术素材无单独授权。
+Project code, shaders, build scripts and documentation use the MIT license.
+Original illustrations and screenshots may accompany project source and builds.
+No separate license for standalone artwork is granted.
+
+Concrete049 (ambientCG), SchoolDesk_01 and blue_photo_studio (Poly Haven) use CC0.
+Noto Sans SC uses SIL Open Font License 1.1. See NotoSansSC-OFL.txt.
+Lucide icons include ISC and MIT notices. See Lucide-LICENSE.txt.
+See Assets/specs/specs.json for origins, file hashes and the asset inventory.
+The editable classroom desk copy has a local directory field cleared for privacy.
+Unity and third-party packages retain their respective terms. See Notices/ in
+the Unity repository. No engine or package cache is included in the source.
+
+Asset IDs
+studio_blue
+concrete_049_albedo
+concrete_049_normal_gl
+concrete_049_roughness
+school_desk
+school_desk_albedo
+school_desk_metallic
+school_desk_normal_gl
+school_desk_roughness
+noto_sc_regular
+noto_sc_bold
+lucide_calendar
+lucide_clock
+school_desk_albedo_2k
+concrete_049_albedo_2k
+concrete_049_normal_gl_2k
+concrete_049_roughness_2k
+september_sky

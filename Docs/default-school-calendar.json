@@ -1,0 +1,17 @@
+{
+  "projectName": "高中模拟器",
+  "legacyCodename": "1180",
+  "academicYearStart": "2027-09-01T00:00:00",
+  "firstGaokaoExam": "2030-06-07T00:00:00",
+  "summerEnd": "2030-08-31T00:00:00",
+  "locale": "zh-CN",
+  "region": "Guangdong/Shenzhen",
+  "schoolType": "public_key_high_school",
+  "platform": "Windows",
+  "engine": "Unity_URP",
+  "monthOne": {
+    "start": "2027-09-01",
+    "end": "2027-09-30",
+    "targetPlayMinutes": { "min": 60, "max": 120 }
+  }
+}
